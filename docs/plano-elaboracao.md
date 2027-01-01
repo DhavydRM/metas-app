@@ -8,7 +8,8 @@
 ## 1. Visão Geral e Escopo
 
 - **Nome provisório:** `Metas` *(rebranding completo de logo, cores e fontes previsto para depois do MVP)*
-- **Design System (Paper):** `Metas — Design System & MVP` (`https://app.paper.design/file/01MB79Q9C4JGRMGFBDBRNAAARR/Pa1`)
+- **Design System (Doop):** `Metas — Design System & MVP` (canvas `bzH1FL_PFt`)
+- **Design System (Paper — referência inicial):** `Metas — Design System & MVP` (`https://app.paper.design/file/01MB79Q9C4JGRMGFBDBRNAAARR/Pa1`)
 - **Plataforma:** Android — foco 100% em uso pessoal no MVP, com geração de APK instalável diretamente no aparelho.
 - **Stack principal:** React Native + Expo + TypeScript + Expo Router + SQLite local (`expo-sqlite`) + EAS Build (APK).
 - **Persistência:** 100% offline-first no dispositivo, com exportação e importação manual de backup em JSON.
