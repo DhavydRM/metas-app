@@ -101,6 +101,20 @@ const MIGRATIONS: Migration[] = [
       }
     },
   },
+  {
+    version: 2,
+    name: 'hoje_snapshot_indexes',
+    up: async (db) => {
+      // Garante unicidade de snapshot por rotina/dia e acelera listagem de rotinas ativas
+      await db.execAsync(`
+        CREATE UNIQUE INDEX IF NOT EXISTS idx_daily_entries_routine_date
+          ON daily_entries(routine_id, entry_date)
+          WHERE routine_id IS NOT NULL;
+        CREATE INDEX IF NOT EXISTS idx_routines_active
+          ON routines(is_archived);
+      `);
+    },
+  },
 ];
 
 // Executa migrações versionadas pendentes de forma transacional e idempotente
